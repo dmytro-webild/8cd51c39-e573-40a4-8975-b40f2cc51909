@@ -45,7 +45,7 @@ export default function LandingPage() {
             background={{ variant: "gradient-bars" }}
             title="אורטל הובלות - מעבירים אתכם בביטחון"
             description="שירותי הובלות מקצועיים, מהירים ואמינים לכל חלקי הארץ. אנחנו כאן כדי להפוך את המעבר שלכם לקל ופשוט."
-            buttons={[{ text: "קבלו הצעת מחיר", href: "tel:0503733404" }]}
+            buttons={[{ text: "קבלו הצעת מחיר", href: "https://wa.me/972503733404" }]}
             imageSrc="http://img.b2bpic.net/free-photo/front-view-delivery-man-with-packagaes_23-2148684725.jpg"
             imageAlt="משאית הובלות אורטל הובלות"
             avatars={[
