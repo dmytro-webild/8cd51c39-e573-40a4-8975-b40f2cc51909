@@ -58,7 +58,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/front-view-delivery-man-with-packagaes_23-2148684725.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/front-view-delivery-man-with-packagaes_23-2148684725.jpg?_wi=1"
       imageAlt="משאית הובלות אורטל הובלות"
       avatars={[
         {
@@ -134,7 +134,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/closeup-delivery-man-closing-carboard-box-with-tape-while-preparing-packages-shipment_637285-2244.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-delivery-man-with-packagaes_23-2148684725.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-delivery-man-with-packagaes_23-2148684725.jpg?_wi=2",
           imageAlt: "moving boxes packaging secure",
         },
         {
@@ -158,7 +158,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/delivery-employees-working-together_23-2148890051.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/serious-workers-comparing-results_1170-66.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/serious-workers-comparing-results_1170-66.jpg?_wi=1",
           imageAlt: "moving boxes packaging secure",
         },
       ]}
@@ -270,7 +270,7 @@ export default function LandingPage() {
           content: "כן, כל ההובלות שלנו מבוטחות כחוק.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/serious-workers-comparing-results_1170-66.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/serious-workers-comparing-results_1170-66.jpg?_wi=2"
       mediaAnimation="slide-up"
       title="שאלות נפוצות"
       description="יש לכם שאלות? מצאנו תשובות עבורכם."
