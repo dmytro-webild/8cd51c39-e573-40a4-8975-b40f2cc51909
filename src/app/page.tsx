@@ -114,8 +114,8 @@ export default function LandingPage() {
             title="המספרים מדברים בעד עצמם"
             description="שנים של מצוינות בשירותי הובלה."
             metrics={[
-              { id: "1", value: "15+", title: "שנות ניסיון", description: "ניסיון עשיר בכל סוגי ההובלות", icon: Award },
-              { id: "2", value: "2000+", title: "לקוחות מרוצים", description: "משפחות ועסקים שעברו איתנו", icon: Users },
+              { id: "1", value: "10+", title: "שנות ניסיון", description: "ניסיון עשיר בכל סוגי ההובלות", icon: Award },
+              { id: "2", value: "1000+", title: "לקוחות מרוצים", description: "משפחות ועסקים שעברו איתנו", icon: Users },
               { id: "3", value: "99%", title: "דיוק בזמנים", description: "הובלה שמגיעה בדיוק בזמן - התחייבות שלנו", icon: Clock }
             ]}
           />
