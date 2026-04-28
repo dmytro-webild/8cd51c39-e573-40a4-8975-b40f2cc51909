@@ -158,6 +158,7 @@ export default function LandingPage() {
             tag="צור קשר"
             title="מוכנים למעבר? אנחנו כאן"
             description="השאירו פרטים ונחזור אליכם עם הצעת מחיר משתלמת במיוחד."
+            buttonText="קבל הצעת מחיר ללא התחייבות"
           />
         </div>
 
