@@ -159,7 +159,7 @@ export default function LandingPage() {
             useInvertedBackground={false}
             background={{ variant: "gradient-bars" }}
             tag="צור קשר"
-            title="מוכנים למעבר? אנחנו כאן"
+            title="בואו נתחיל - תאמו הובלה עוד היום"
             description="השאירו פרטים ונחזור אליכם עם הצעת מחיר משתלמת במיוחד. ניתן גם ליצור קשר ישירות: 050-3733404, אורי - 053-7020270."
             buttonText="קבל הצעת מחיר ללא התחייבות"
           />
