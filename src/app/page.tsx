@@ -83,7 +83,7 @@ export default function LandingPage() {
             useInvertedBackground={false}
             showStepNumbers={true}
             title="למה לבחור באורטל הובלות?"
-            description="אנחנו מציעים פתרונות מקיפים לכל סוגי ההובלות בפריסה ארצית."
+            description="אנחנו מציעים פתרונות מקיפים לכל סוגי ההובלות בפריסה ארצית. לכל שאלה, ניתן לפנות אלינו בטלפונים: חברה: 050-3733404, שותף (אורי): 053-7020270."
             features={[
               {
                 title: "אריזה בטוחה",                description: "שימוש בחומרי אריזה איכותיים ושמירה מקסימלית על הרכוש.",                phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-delivery-woman-holding-box_23-2149103404.jpg" },
@@ -156,7 +156,7 @@ export default function LandingPage() {
             background={{ variant: "gradient-bars" }}
             tag="צור קשר"
             title="מוכנים למעבר? אנחנו כאן"
-            description="השאירו פרטים ונחזור אליכם עם הצעת מחיר משתלמת במיוחד."
+            description="השאירו פרטים ונחזור אליכם עם הצעת מחיר משתלמת במיוחד. ניתן גם ליצור קשר ישירות: חברה - 050-3733404, אורי - 053-7020270."
             buttonText="קבל הצעת מחיר ללא התחייבות"
           />
         </div>
